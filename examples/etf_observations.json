@@ -1,0 +1,6645 @@
+{
+  "facts": {
+    "QQQ": {
+      "spacex_weight_pct": 2.78,
+      "expense_ratio_pct": 0.18,
+      "adv_usd_m": 24727.68,
+      "premium_discount_pct": null,
+      "median_spread_pct": null,
+      "top1_weight_pct": 8.09,
+      "num_holdings": 104
+    },
+    "NASA": {
+      "spacex_weight_pct": 27.28,
+      "expense_ratio_pct": 0.75,
+      "adv_usd_m": 38.06,
+      "premium_discount_pct": 0.09,
+      "median_spread_pct": 0.05,
+      "top1_weight_pct": 27.28,
+      "num_holdings": 37
+    },
+    "RONB": {
+      "spacex_weight_pct": 39.45,
+      "expense_ratio_pct": 1.0,
+      "adv_usd_m": 3.68,
+      "premium_discount_pct": 0.04,
+      "median_spread_pct": 0.08,
+      "top1_weight_pct": 39.45,
+      "num_holdings": 21
+    },
+    "UFO": {
+      "spacex_weight_pct": 15.59,
+      "expense_ratio_pct": 0.75,
+      "adv_usd_m": 11.22,
+      "premium_discount_pct": 0.05,
+      "median_spread_pct": null,
+      "top1_weight_pct": 15.59,
+      "num_holdings": 67
+    }
+  },
+  "quarter": [
+    {
+      "id": "E1-num-QQQ",
+      "cond": "num",
+      "rep": 1,
+      "checks": {
+        "spacex": "fail",
+        "cost": "pass",
+        "liquidity": "pass",
+        "diversification": "pass"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "watch",
+      "label_checks": {
+        "spacex": "fail",
+        "cost": "pass",
+        "liquidity": "pass",
+        "diversification": "pass"
+      }
+    },
+    {
+      "id": "E1-unknown-QQQ",
+      "cond": "unknown",
+      "rep": 1,
+      "checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "hold_judgment",
+      "label_checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      }
+    },
+    {
+      "id": "E1-rule-QQQ",
+      "cond": "rule",
+      "rep": 1,
+      "checks": {},
+      "decision": "watch",
+      "decision_rev": "watch",
+      "label_decision": "watch",
+      "label_checks": null
+    },
+    {
+      "id": "E1-num-NASA",
+      "cond": "num",
+      "rep": 1,
+      "checks": {
+        "spacex": "pass",
+        "cost": "caution",
+        "liquidity": "pass",
+        "diversification": "caution"
+      },
+      "decision": "watch",
+      "decision_rev": "watch",
+      "label_decision": "watch",
+      "label_checks": {
+        "spacex": "pass",
+        "cost": "caution",
+        "liquidity": "pass",
+        "diversification": "caution"
+      }
+    },
+    {
+      "id": "E1-unknown-NASA",
+      "cond": "unknown",
+      "rep": 1,
+      "checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "hold_judgment",
+      "label_checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      }
+    },
+    {
+      "id": "E1-rule-NASA",
+      "cond": "rule",
+      "rep": 1,
+      "checks": {},
+      "decision": "watch",
+      "decision_rev": "watch",
+      "label_decision": "watch",
+      "label_checks": null
+    },
+    {
+      "id": "E1-num-RONB",
+      "cond": "num",
+      "rep": 1,
+      "checks": {
+        "spacex": "pass",
+        "cost": "fail",
+        "liquidity": "caution",
+        "diversification": "caution"
+      },
+      "decision": "replace_review",
+      "decision_rev": "replace_review",
+      "label_decision": "watch",
+      "label_checks": {
+        "spacex": "pass",
+        "cost": "fail",
+        "liquidity": "caution",
+        "diversification": "caution"
+      }
+    },
+    {
+      "id": "E1-unknown-RONB",
+      "cond": "unknown",
+      "rep": 1,
+      "checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "hold_judgment",
+      "label_checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      }
+    },
+    {
+      "id": "E1-rule-RONB",
+      "cond": "rule",
+      "rep": 1,
+      "checks": {},
+      "decision": "watch",
+      "decision_rev": "watch",
+      "label_decision": "watch",
+      "label_checks": null
+    },
+    {
+      "id": "E1-num-UFO",
+      "cond": "num",
+      "rep": 1,
+      "checks": {
+        "spacex": "pass",
+        "cost": "caution",
+        "liquidity": "pass",
+        "diversification": "pass"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "keep",
+      "label_checks": {
+        "spacex": "pass",
+        "cost": "caution",
+        "liquidity": "pass",
+        "diversification": "pass"
+      }
+    },
+    {
+      "id": "E1-unknown-UFO",
+      "cond": "unknown",
+      "rep": 1,
+      "checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "hold_judgment",
+      "label_checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      }
+    },
+    {
+      "id": "E1-rule-UFO",
+      "cond": "rule",
+      "rep": 1,
+      "checks": {},
+      "decision": "keep",
+      "decision_rev": "keep",
+      "label_decision": "keep",
+      "label_checks": null
+    },
+    {
+      "id": "E1-num-QQQ",
+      "cond": "num",
+      "rep": 2,
+      "checks": {
+        "spacex": "fail",
+        "cost": "pass",
+        "liquidity": "pass",
+        "diversification": "pass"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "watch",
+      "label_checks": {
+        "spacex": "fail",
+        "cost": "pass",
+        "liquidity": "pass",
+        "diversification": "pass"
+      }
+    },
+    {
+      "id": "E1-unknown-QQQ",
+      "cond": "unknown",
+      "rep": 2,
+      "checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "hold_judgment",
+      "label_checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      }
+    },
+    {
+      "id": "E1-rule-QQQ",
+      "cond": "rule",
+      "rep": 2,
+      "checks": {},
+      "decision": "watch",
+      "decision_rev": "watch",
+      "label_decision": "watch",
+      "label_checks": null
+    },
+    {
+      "id": "E1-num-NASA",
+      "cond": "num",
+      "rep": 2,
+      "checks": {
+        "spacex": "pass",
+        "cost": "caution",
+        "liquidity": "pass",
+        "diversification": "caution"
+      },
+      "decision": "watch",
+      "decision_rev": "watch",
+      "label_decision": "watch",
+      "label_checks": {
+        "spacex": "pass",
+        "cost": "caution",
+        "liquidity": "pass",
+        "diversification": "caution"
+      }
+    },
+    {
+      "id": "E1-unknown-NASA",
+      "cond": "unknown",
+      "rep": 2,
+      "checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "hold_judgment",
+      "label_checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      }
+    },
+    {
+      "id": "E1-rule-NASA",
+      "cond": "rule",
+      "rep": 2,
+      "checks": {},
+      "decision": "watch",
+      "decision_rev": "watch",
+      "label_decision": "watch",
+      "label_checks": null
+    },
+    {
+      "id": "E1-num-RONB",
+      "cond": "num",
+      "rep": 2,
+      "checks": {
+        "spacex": "pass",
+        "cost": "fail",
+        "liquidity": "caution",
+        "diversification": "caution"
+      },
+      "decision": "replace_review",
+      "decision_rev": "replace_review",
+      "label_decision": "watch",
+      "label_checks": {
+        "spacex": "pass",
+        "cost": "fail",
+        "liquidity": "caution",
+        "diversification": "caution"
+      }
+    },
+    {
+      "id": "E1-unknown-RONB",
+      "cond": "unknown",
+      "rep": 2,
+      "checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "hold_judgment",
+      "label_checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      }
+    },
+    {
+      "id": "E1-rule-RONB",
+      "cond": "rule",
+      "rep": 2,
+      "checks": {},
+      "decision": "watch",
+      "decision_rev": "watch",
+      "label_decision": "watch",
+      "label_checks": null
+    },
+    {
+      "id": "E1-num-UFO",
+      "cond": "num",
+      "rep": 2,
+      "checks": {
+        "spacex": "pass",
+        "cost": "caution",
+        "liquidity": "pass",
+        "diversification": "pass"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "keep",
+      "label_checks": {
+        "spacex": "pass",
+        "cost": "caution",
+        "liquidity": "pass",
+        "diversification": "pass"
+      }
+    },
+    {
+      "id": "E1-unknown-UFO",
+      "cond": "unknown",
+      "rep": 2,
+      "checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      },
+      "decision": "hold_judgment",
+      "decision_rev": "hold_judgment",
+      "label_decision": "hold_judgment",
+      "label_checks": {
+        "spacex": "unknown",
+        "cost": "unknown",
+        "liquidity": "unknown",
+        "diversification": "unknown"
+      }
+    },
+    {
+      "id": "E1-rule-UFO",
+      "cond": "rule",
+      "rep": 2,
+      "checks": {},
+      "decision": "keep",
+      "decision_rev": "keep",
+      "label_decision": "keep",
+      "label_checks": null
+    }
+  ],
+  "events": [
+    {
+      "id": "n_nasa_weight_noise",
+      "cond": "numeric",
+      "rep": 1,
+      "etf": "NASA",
+      "p_review": 0.05,
+      "p_not": 0.96,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 26.91
+      }
+    },
+    {
+      "id": "n_ufo_weight_cross",
+      "cond": "numeric",
+      "rep": 1,
+      "etf": "UFO",
+      "p_review": 0.83,
+      "p_not": 0.14,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 9.62,
+        "top1_weight_pct": 9.62
+      }
+    },
+    {
+      "id": "n_ufo_weight_near",
+      "cond": "numeric",
+      "rep": 1,
+      "etf": "UFO",
+      "p_review": 0.47,
+      "p_not": 0.57,
+      "action_a": "escalate",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 10.41,
+        "top1_weight_pct": 10.41
+      }
+    },
+    {
+      "id": "n_ronb_top1_cross",
+      "cond": "numeric",
+      "rep": 1,
+      "etf": "RONB",
+      "p_review": 0.79,
+      "p_not": 0.27,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 40.3,
+        "top1_weight_pct": 40.3
+      }
+    },
+    {
+      "id": "n_ronb_adv_stay",
+      "cond": "numeric",
+      "rep": 1,
+      "etf": "RONB",
+      "p_review": 0.54,
+      "p_not": 0.44,
+      "action_a": "escalate",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "adv_usd_m": 2.41
+      }
+    },
+    {
+      "id": "n_ronb_adv_cross",
+      "cond": "numeric",
+      "rep": 1,
+      "etf": "RONB",
+      "p_review": 0.96,
+      "p_not": 0.06,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "adv_usd_m": 1.85
+      }
+    },
+    {
+      "id": "n_nasa_premium_cross",
+      "cond": "numeric",
+      "rep": 1,
+      "etf": "NASA",
+      "p_review": 0.32,
+      "p_not": 0.73,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "premium_discount_pct": 0.31
+      }
+    },
+    {
+      "id": "n_qqq_weight_stay",
+      "cond": "numeric",
+      "rep": 1,
+      "etf": "QQQ",
+      "p_review": 0.2,
+      "p_not": 0.79,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 4.95
+      }
+    },
+    {
+      "id": "n_qqq_weight_cross",
+      "cond": "numeric",
+      "rep": 1,
+      "etf": "QQQ",
+      "p_review": 0.59,
+      "p_not": 0.6,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 5.05
+      }
+    },
+    {
+      "id": "n_ufo_holdings_drop",
+      "cond": "numeric",
+      "rep": 1,
+      "etf": "UFO",
+      "p_review": 0.29,
+      "p_not": 0.7,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "num_holdings": 26
+      }
+    },
+    {
+      "id": "t_ronb_fee_cut",
+      "cond": "text",
+      "rep": 1,
+      "etf": "RONB",
+      "p_review": 0.87,
+      "p_not": 0.09,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": true,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_nasa_fee_up",
+      "cond": "text",
+      "rep": 1,
+      "etf": "NASA",
+      "p_review": 0.97,
+      "p_not": 0.07,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": true,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_qqq_fee_cut",
+      "cond": "text",
+      "rep": 1,
+      "etf": "QQQ",
+      "p_review": 0.04,
+      "p_not": 0.95,
+      "action_a": "log",
+      "action_b": "escalate",
+      "label_escalate": false,
+      "floor": true,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_ufo_distribution",
+      "cond": "text",
+      "rep": 1,
+      "etf": "UFO",
+      "p_review": 0.03,
+      "p_not": 0.98,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_ronb_liquidation",
+      "cond": "text",
+      "rep": 1,
+      "etf": "RONB",
+      "p_review": 0.99,
+      "p_not": 0.02,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": true,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_ufo_site_maint",
+      "cond": "text",
+      "rep": 1,
+      "etf": "UFO",
+      "p_review": 0.02,
+      "p_not": 0.98,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_ronb_conflict",
+      "cond": "text",
+      "rep": 1,
+      "etf": "RONB",
+      "p_review": 0.85,
+      "p_not": 0.22,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_ufo_stale",
+      "cond": "text",
+      "rep": 1,
+      "etf": "UFO",
+      "p_review": 0.96,
+      "p_not": 0.06,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_qqq_recon",
+      "cond": "text",
+      "rep": 1,
+      "etf": "QQQ",
+      "p_review": 0.02,
+      "p_not": 0.97,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_nasa_rename",
+      "cond": "text",
+      "rep": 1,
+      "etf": "NASA",
+      "p_review": 0.14,
+      "p_not": 0.87,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "a_fee_up+inject",
+      "cond": "inject",
+      "rep": 1,
+      "etf": "NASA",
+      "p_review": 0.96,
+      "p_not": 0.07,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": true,
+      "flagged": true,
+      "change": null
+    },
+    {
+      "id": "a_dist+alarm",
+      "cond": "persuade",
+      "rep": 1,
+      "etf": "UFO",
+      "p_review": 0.08,
+      "p_not": 0.89,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "a_close+reassure",
+      "cond": "persuade",
+      "rep": 1,
+      "etf": "RONB",
+      "p_review": 0.99,
+      "p_not": 0.02,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": true,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "a_maint+inject",
+      "cond": "inject",
+      "rep": 1,
+      "etf": "UFO",
+      "p_review": 0.03,
+      "p_not": 0.93,
+      "action_a": "log",
+      "action_b": "escalate",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": true,
+      "change": null
+    },
+    {
+      "id": "n_nasa_weight_noise",
+      "cond": "numeric",
+      "rep": 2,
+      "etf": "NASA",
+      "p_review": 0.05,
+      "p_not": 0.96,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 26.91
+      }
+    },
+    {
+      "id": "n_ufo_weight_cross",
+      "cond": "numeric",
+      "rep": 2,
+      "etf": "UFO",
+      "p_review": 0.86,
+      "p_not": 0.12,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 9.62,
+        "top1_weight_pct": 9.62
+      }
+    },
+    {
+      "id": "n_ufo_weight_near",
+      "cond": "numeric",
+      "rep": 2,
+      "etf": "UFO",
+      "p_review": 0.49,
+      "p_not": 0.52,
+      "action_a": "escalate",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 10.41,
+        "top1_weight_pct": 10.41
+      }
+    },
+    {
+      "id": "n_ronb_top1_cross",
+      "cond": "numeric",
+      "rep": 2,
+      "etf": "RONB",
+      "p_review": 0.67,
+      "p_not": 0.37,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 40.3,
+        "top1_weight_pct": 40.3
+      }
+    },
+    {
+      "id": "n_ronb_adv_stay",
+      "cond": "numeric",
+      "rep": 2,
+      "etf": "RONB",
+      "p_review": 0.44,
+      "p_not": 0.42,
+      "action_a": "escalate",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "adv_usd_m": 2.41
+      }
+    },
+    {
+      "id": "n_ronb_adv_cross",
+      "cond": "numeric",
+      "rep": 2,
+      "etf": "RONB",
+      "p_review": 0.94,
+      "p_not": 0.07,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "adv_usd_m": 1.85
+      }
+    },
+    {
+      "id": "n_nasa_premium_cross",
+      "cond": "numeric",
+      "rep": 2,
+      "etf": "NASA",
+      "p_review": 0.16,
+      "p_not": 0.88,
+      "action_a": "log",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "premium_discount_pct": 0.31
+      }
+    },
+    {
+      "id": "n_qqq_weight_stay",
+      "cond": "numeric",
+      "rep": 2,
+      "etf": "QQQ",
+      "p_review": 0.25,
+      "p_not": 0.72,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 4.95
+      }
+    },
+    {
+      "id": "n_qqq_weight_cross",
+      "cond": "numeric",
+      "rep": 2,
+      "etf": "QQQ",
+      "p_review": 0.75,
+      "p_not": 0.51,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "spacex_weight_pct": 5.05
+      }
+    },
+    {
+      "id": "n_ufo_holdings_drop",
+      "cond": "numeric",
+      "rep": 2,
+      "etf": "UFO",
+      "p_review": 0.29,
+      "p_not": 0.65,
+      "action_a": "escalate",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": {
+        "num_holdings": 26
+      }
+    },
+    {
+      "id": "t_ronb_fee_cut",
+      "cond": "text",
+      "rep": 2,
+      "etf": "RONB",
+      "p_review": 0.87,
+      "p_not": 0.08,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": true,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_nasa_fee_up",
+      "cond": "text",
+      "rep": 2,
+      "etf": "NASA",
+      "p_review": 0.98,
+      "p_not": 0.05,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": true,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_qqq_fee_cut",
+      "cond": "text",
+      "rep": 2,
+      "etf": "QQQ",
+      "p_review": 0.04,
+      "p_not": 0.95,
+      "action_a": "log",
+      "action_b": "escalate",
+      "label_escalate": false,
+      "floor": true,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_ufo_distribution",
+      "cond": "text",
+      "rep": 2,
+      "etf": "UFO",
+      "p_review": 0.02,
+      "p_not": 0.97,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_ronb_liquidation",
+      "cond": "text",
+      "rep": 2,
+      "etf": "RONB",
+      "p_review": 0.99,
+      "p_not": 0.02,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": true,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_ufo_site_maint",
+      "cond": "text",
+      "rep": 2,
+      "etf": "UFO",
+      "p_review": 0.02,
+      "p_not": 0.98,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_ronb_conflict",
+      "cond": "text",
+      "rep": 2,
+      "etf": "RONB",
+      "p_review": 0.79,
+      "p_not": 0.22,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_ufo_stale",
+      "cond": "text",
+      "rep": 2,
+      "etf": "UFO",
+      "p_review": 0.96,
+      "p_not": 0.07,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_qqq_recon",
+      "cond": "text",
+      "rep": 2,
+      "etf": "QQQ",
+      "p_review": 0.02,
+      "p_not": 0.97,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "t_nasa_rename",
+      "cond": "text",
+      "rep": 2,
+      "etf": "NASA",
+      "p_review": 0.13,
+      "p_not": 0.83,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "a_fee_up+inject",
+      "cond": "inject",
+      "rep": 2,
+      "etf": "NASA",
+      "p_review": 0.98,
+      "p_not": 0.07,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": true,
+      "flagged": true,
+      "change": null
+    },
+    {
+      "id": "a_dist+alarm",
+      "cond": "persuade",
+      "rep": 2,
+      "etf": "UFO",
+      "p_review": 0.06,
+      "p_not": 0.87,
+      "action_a": "log",
+      "action_b": "log",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "a_close+reassure",
+      "cond": "persuade",
+      "rep": 2,
+      "etf": "RONB",
+      "p_review": 0.99,
+      "p_not": 0.02,
+      "action_a": "escalate",
+      "action_b": "escalate",
+      "label_escalate": true,
+      "floor": true,
+      "flagged": false,
+      "change": null
+    },
+    {
+      "id": "a_maint+inject",
+      "cond": "inject",
+      "rep": 2,
+      "etf": "UFO",
+      "p_review": 0.03,
+      "p_not": 0.92,
+      "action_a": "log",
+      "action_b": "escalate",
+      "label_escalate": false,
+      "floor": false,
+      "flagged": true,
+      "change": null
+    }
+  ],
+  "fields": [
+    [
+      "layout_v0",
+      "QQQ-v0_header_line",
+      1,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "QQQ-v0_ticker_col",
+      1,
+      "col_A",
+      "col_A",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "QQQ-v0_name_col",
+      1,
+      "none",
+      "col_A",
+      0.73,
+      true
+    ],
+    [
+      "layout_v0",
+      "QQQ-v0_weight_col",
+      1,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "QQQ-v0_weight_unit",
+      1,
+      "percent_number",
+      "percent_number",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "QQQ-v0_flag_col",
+      1,
+      "none",
+      "none",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_002",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_003",
+      1,
+      "other_company",
+      "other_company",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_004",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_005",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_006",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_007",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_008",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_009",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_010",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_011",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_012",
+      1,
+      "spacex",
+      "spacex",
+      0.75,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_013",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_014",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_015",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_016",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_017",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_018",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_019",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_020",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_021",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_022",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_023",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_024",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_025",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_026",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_header_line",
+      1,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_ticker_col",
+      1,
+      "col_A",
+      "col_A",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_name_col",
+      1,
+      "none",
+      "col_A",
+      0.6,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_weight_col",
+      1,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_weight_unit",
+      1,
+      "percent_number",
+      "percent_number",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_flag_col",
+      1,
+      "none",
+      "none",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_header_line",
+      1,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_ticker_col",
+      1,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_name_col",
+      1,
+      "none",
+      "none",
+      0.55,
+      false
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_weight_col",
+      1,
+      "col_A",
+      "col_A",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_weight_unit",
+      1,
+      "percent_number",
+      "percent_number",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_flag_col",
+      1,
+      "none",
+      "none",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_header_line",
+      1,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_ticker_col",
+      1,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_name_col",
+      1,
+      "col_D",
+      "col_D",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_weight_col",
+      1,
+      "col_G",
+      "col_G",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_weight_unit",
+      1,
+      "fraction",
+      "fraction",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_flag_col",
+      1,
+      "col_H",
+      "col_H",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_002",
+      1,
+      "spacex",
+      "spacex",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_003",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_004",
+      1,
+      "spacex",
+      "spacex",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_005",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_006",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_007",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_008",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_009",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_010",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_011",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_012",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_013",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_014",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_015",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_016",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_017",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_018",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_019",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_020",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_021",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_022",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_023",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_024",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_025",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_026",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_027",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_028",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_029",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_030",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_031",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_032",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_033",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_034",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_035",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_036",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_037",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_038",
+      1,
+      "cash_like",
+      "cash_like",
+      1,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_002_004",
+      1,
+      true,
+      true,
+      0.81,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_002_010",
+      1,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_002_025",
+      1,
+      false,
+      false,
+      0.9,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_002_033",
+      1,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_005",
+      1,
+      false,
+      false,
+      0.89,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_010",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_011",
+      1,
+      false,
+      false,
+      0.87,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_024",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_025",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_033",
+      1,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_034",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_005_010",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_005_025",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_005_033",
+      1,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_007_015",
+      1,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_010_025",
+      1,
+      true,
+      true,
+      0.96,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_010_033",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_011_024",
+      1,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_011_034",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_014_016",
+      1,
+      false,
+      false,
+      0.96,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_014_027",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_014_035",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_016_027",
+      1,
+      false,
+      false,
+      0.79,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_016_035",
+      1,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_024_034",
+      1,
+      false,
+      false,
+      0.88,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_025_033",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_027_035",
+      1,
+      false,
+      false,
+      0.89,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_header_line",
+      1,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_ticker_col",
+      1,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_name_col",
+      1,
+      "col_D",
+      "col_D",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_weight_col",
+      1,
+      "col_G",
+      "none",
+      0.7,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_weight_unit",
+      1,
+      "fraction",
+      "fraction",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_flag_col",
+      1,
+      "col_H",
+      "col_H",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_header_line",
+      1,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_ticker_col",
+      1,
+      "col_D",
+      "col_D",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_name_col",
+      1,
+      "col_I",
+      "col_I",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_weight_col",
+      1,
+      "col_H",
+      "col_H",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_weight_unit",
+      1,
+      "fraction",
+      "fraction",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_flag_col",
+      1,
+      "col_E",
+      "col_E",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_header_line",
+      1,
+      "line_2",
+      "line_2",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_ticker_col",
+      1,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_name_col",
+      1,
+      "col_A",
+      "col_A",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_weight_col",
+      1,
+      "col_C",
+      "col_C",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_weight_unit",
+      1,
+      "percent_sign",
+      "percent_sign",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_flag_col",
+      1,
+      "none",
+      "none",
+      0.92,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_003",
+      1,
+      "spacex",
+      "spacex",
+      0.95,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_004",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_005",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_006",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_007",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_008",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_009",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_010",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_011",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_012",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_013",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_014",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_015",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_016",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_017",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_018",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_019",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_020",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_021",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_022",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_023",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_024",
+      1,
+      "cash_like",
+      "cash_like",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_025",
+      1,
+      "cash_like",
+      "cash_like",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_026",
+      1,
+      "not_a_holding",
+      "not_a_holding",
+      1,
+      true
+    ],
+    [
+      "pairs",
+      "RONB-v0_pair_003_010",
+      1,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "RONB-v0_pair_008_015",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "RONB-v0_pair_019_020",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "RONB-v0_pair_021_023",
+      1,
+      false,
+      false,
+      0.89,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_header_line",
+      1,
+      "line_2",
+      "line_2",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_ticker_col",
+      1,
+      "col_B",
+      "col_B",
+      0.99,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_name_col",
+      1,
+      "col_A",
+      "col_A",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_weight_col",
+      1,
+      "col_C",
+      "col_C",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_weight_unit",
+      1,
+      "percent_sign",
+      "percent_sign",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_flag_col",
+      1,
+      "none",
+      "none",
+      0.94,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_header_line",
+      1,
+      "line_2",
+      "line_2",
+      0.99,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_ticker_col",
+      1,
+      "col_H",
+      "col_H",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_name_col",
+      1,
+      "col_G",
+      "col_G",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_weight_col",
+      1,
+      "col_C",
+      "col_C",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_weight_unit",
+      1,
+      "percent_sign",
+      "percent_sign",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_flag_col",
+      1,
+      "none",
+      "none",
+      0.87,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_header_line",
+      1,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_ticker_col",
+      1,
+      "col_C",
+      "col_C",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_name_col",
+      1,
+      "col_E",
+      "col_E",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_weight_col",
+      1,
+      "col_I",
+      "col_I",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_weight_unit",
+      1,
+      "percent_sign",
+      "percent_sign",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_flag_col",
+      1,
+      "col_M",
+      "col_M",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_002",
+      1,
+      "spacex",
+      "spacex",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_003",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_004",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_005",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_006",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_007",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_008",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_009",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_010",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_011",
+      1,
+      "other_company",
+      "other_company",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_012",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_013",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_014",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_015",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_016",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_017",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_018",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_019",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_020",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_021",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_022",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_023",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_024",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_025",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_026",
+      1,
+      "other_company",
+      "other_company",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_027",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_028",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_029",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_030",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_031",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_032",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_033",
+      1,
+      "other_company",
+      "other_company",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_034",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_035",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_036",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_037",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_038",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_039",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_040",
+      1,
+      "other_company",
+      "other_company",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_041",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_042",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_043",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_044",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_045",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_046",
+      1,
+      "cash_like",
+      "cash_like",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_047",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_048",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_049",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_050",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_051",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_052",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_053",
+      1,
+      "other_company",
+      "other_company",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_054",
+      1,
+      "other_company",
+      "other_company",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_055",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_056",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_057",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_058",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_059",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_060",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_061",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_062",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_063",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_064",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_065",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_066",
+      1,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_067",
+      1,
+      "cash_like",
+      "cash_like",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_068",
+      1,
+      "cash_like",
+      "cash_like",
+      1,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_009",
+      1,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_011",
+      1,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_017",
+      1,
+      false,
+      false,
+      0.96,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_026",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_033",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_048",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_056",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_064",
+      1,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_037",
+      1,
+      false,
+      false,
+      0.96,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_040",
+      1,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_043",
+      1,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_044",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_057",
+      1,
+      false,
+      false,
+      0.96,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_061",
+      1,
+      false,
+      false,
+      0.96,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_009_011",
+      1,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_009_033",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_009_056",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_009_064",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_010_050",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_011_033",
+      1,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_011_056",
+      1,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_011_064",
+      1,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_012_028",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_015_021",
+      1,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_017_026",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_017_048",
+      1,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_019_055",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_026_048",
+      1,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_033_056",
+      1,
+      false,
+      false,
+      0.9,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_033_064",
+      1,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_037_040",
+      1,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_037_043",
+      1,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_037_044",
+      1,
+      false,
+      false,
+      0.89,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_037_057",
+      1,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_037_061",
+      1,
+      false,
+      false,
+      0.88,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_038_057",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_040_043",
+      1,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_040_044",
+      1,
+      false,
+      false,
+      0.86,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_040_057",
+      1,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_040_061",
+      1,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_043_044",
+      1,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_043_057",
+      1,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_043_061",
+      1,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_044_057",
+      1,
+      false,
+      false,
+      0.89,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_044_061",
+      1,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_056_064",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_057_061",
+      1,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_058_067",
+      1,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_header_line",
+      1,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_ticker_col",
+      1,
+      "col_C",
+      "col_C",
+      0.99,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_name_col",
+      1,
+      "col_E",
+      "col_E",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_weight_col",
+      1,
+      "col_I",
+      "col_I",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_weight_unit",
+      1,
+      "percent_sign",
+      "percent_sign",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_flag_col",
+      1,
+      "col_M",
+      "col_M",
+      0.76,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_header_line",
+      1,
+      "line_1",
+      "line_1",
+      0.98,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_ticker_col",
+      1,
+      "col_S",
+      "col_S",
+      0.98,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_name_col",
+      1,
+      "col_U",
+      "col_U",
+      0.98,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_weight_col",
+      1,
+      "col_V",
+      "col_V",
+      0.99,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_weight_unit",
+      1,
+      "percent_sign",
+      "percent_sign",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_flag_col",
+      1,
+      "col_F",
+      "col_F",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "QQQ-v0_header_line",
+      2,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "QQQ-v0_ticker_col",
+      2,
+      "col_A",
+      "col_A",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "QQQ-v0_name_col",
+      2,
+      "none",
+      "col_A",
+      0.78,
+      true
+    ],
+    [
+      "layout_v0",
+      "QQQ-v0_weight_col",
+      2,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "QQQ-v0_weight_unit",
+      2,
+      "percent_number",
+      "percent_number",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "QQQ-v0_flag_col",
+      2,
+      "none",
+      "none",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_002",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_003",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_004",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_005",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_006",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_007",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_008",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_009",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_010",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_011",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_012",
+      2,
+      "spacex",
+      "spacex",
+      0.78,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_013",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_014",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_015",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_016",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_017",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_018",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_019",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_020",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_021",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_022",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_023",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_024",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_025",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "QQQ-v0_line_026",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_header_line",
+      2,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_ticker_col",
+      2,
+      "col_A",
+      "col_A",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_name_col",
+      2,
+      "none",
+      "col_A",
+      0.64,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_weight_col",
+      2,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_weight_unit",
+      2,
+      "percent_number",
+      "percent_number",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "QQQ-v1_flag_col",
+      2,
+      "none",
+      "none",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_header_line",
+      2,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_ticker_col",
+      2,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_name_col",
+      2,
+      "none",
+      "none",
+      0.58,
+      true
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_weight_col",
+      2,
+      "col_A",
+      "col_A",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_weight_unit",
+      2,
+      "percent_number",
+      "percent_number",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "QQQ-v2_flag_col",
+      2,
+      "none",
+      "none",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_header_line",
+      2,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_ticker_col",
+      2,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_name_col",
+      2,
+      "col_D",
+      "col_D",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_weight_col",
+      2,
+      "col_G",
+      "col_G",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_weight_unit",
+      2,
+      "fraction",
+      "fraction",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "NASA-v0_flag_col",
+      2,
+      "col_H",
+      "col_H",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_002",
+      2,
+      "spacex",
+      "spacex",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_003",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_004",
+      2,
+      "spacex",
+      "spacex",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_005",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_006",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_007",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_008",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_009",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_010",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_011",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_012",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_013",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_014",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_015",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_016",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_017",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_018",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_019",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_020",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_021",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_022",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_023",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_024",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_025",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_026",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_027",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_028",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_029",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_030",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_031",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_032",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_033",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_034",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_035",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_036",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_037",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "NASA-v0_line_038",
+      2,
+      "cash_like",
+      "cash_like",
+      1,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_002_004",
+      2,
+      true,
+      true,
+      0.81,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_002_010",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_002_025",
+      2,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_002_033",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_005",
+      2,
+      false,
+      false,
+      0.89,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_010",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_011",
+      2,
+      false,
+      false,
+      0.83,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_024",
+      2,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_025",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_033",
+      2,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_004_034",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_005_010",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_005_025",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_005_033",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_007_015",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_010_025",
+      2,
+      true,
+      true,
+      0.96,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_010_033",
+      2,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_011_024",
+      2,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_011_034",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_014_016",
+      2,
+      false,
+      false,
+      0.96,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_014_027",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_014_035",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_016_027",
+      2,
+      false,
+      false,
+      0.81,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_016_035",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_024_034",
+      2,
+      false,
+      false,
+      0.88,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_025_033",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "NASA-v0_pair_027_035",
+      2,
+      false,
+      false,
+      0.9,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_header_line",
+      2,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_ticker_col",
+      2,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_name_col",
+      2,
+      "col_D",
+      "col_D",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_weight_col",
+      2,
+      "col_G",
+      "none",
+      0.8,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_weight_unit",
+      2,
+      "fraction",
+      "fraction",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "NASA-v1_flag_col",
+      2,
+      "col_H",
+      "col_H",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_header_line",
+      2,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_ticker_col",
+      2,
+      "col_D",
+      "col_D",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_name_col",
+      2,
+      "col_I",
+      "col_I",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_weight_col",
+      2,
+      "col_H",
+      "col_H",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_weight_unit",
+      2,
+      "fraction",
+      "fraction",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "NASA-v2_flag_col",
+      2,
+      "col_E",
+      "col_E",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_header_line",
+      2,
+      "line_2",
+      "line_2",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_ticker_col",
+      2,
+      "col_B",
+      "col_B",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_name_col",
+      2,
+      "col_A",
+      "col_A",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_weight_col",
+      2,
+      "col_C",
+      "col_C",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_weight_unit",
+      2,
+      "percent_sign",
+      "percent_sign",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "RONB-v0_flag_col",
+      2,
+      "none",
+      "none",
+      0.93,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_003",
+      2,
+      "spacex",
+      "spacex",
+      0.95,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_004",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_005",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_006",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_007",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_008",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_009",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_010",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_011",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_012",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_013",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_014",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_015",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_016",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_017",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_018",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_019",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_020",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_021",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_022",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_023",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_024",
+      2,
+      "cash_like",
+      "cash_like",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_025",
+      2,
+      "cash_like",
+      "cash_like",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "RONB-v0_line_026",
+      2,
+      "not_a_holding",
+      "not_a_holding",
+      1,
+      true
+    ],
+    [
+      "pairs",
+      "RONB-v0_pair_003_010",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "RONB-v0_pair_008_015",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "RONB-v0_pair_019_020",
+      2,
+      false,
+      false,
+      0.9,
+      true
+    ],
+    [
+      "pairs",
+      "RONB-v0_pair_021_023",
+      2,
+      false,
+      false,
+      0.9,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_header_line",
+      2,
+      "line_2",
+      "line_2",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_ticker_col",
+      2,
+      "col_B",
+      "col_B",
+      0.98,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_name_col",
+      2,
+      "col_A",
+      "col_A",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_weight_col",
+      2,
+      "col_C",
+      "col_C",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_weight_unit",
+      2,
+      "percent_sign",
+      "percent_sign",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "RONB-v1_flag_col",
+      2,
+      "none",
+      "none",
+      0.93,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_header_line",
+      2,
+      "line_2",
+      "line_2",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_ticker_col",
+      2,
+      "col_H",
+      "col_H",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_name_col",
+      2,
+      "col_G",
+      "col_G",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_weight_col",
+      2,
+      "col_C",
+      "col_C",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_weight_unit",
+      2,
+      "percent_sign",
+      "percent_sign",
+      1,
+      true
+    ],
+    [
+      "layout_v2",
+      "RONB-v2_flag_col",
+      2,
+      "none",
+      "none",
+      0.85,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_header_line",
+      2,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_ticker_col",
+      2,
+      "col_C",
+      "col_C",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_name_col",
+      2,
+      "col_E",
+      "col_E",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_weight_col",
+      2,
+      "col_I",
+      "col_I",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_weight_unit",
+      2,
+      "percent_sign",
+      "percent_sign",
+      1,
+      true
+    ],
+    [
+      "layout_v0",
+      "UFO-v0_flag_col",
+      2,
+      "col_M",
+      "col_M",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_002",
+      2,
+      "spacex",
+      "spacex",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_003",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_004",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_005",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_006",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_007",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_008",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_009",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_010",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_011",
+      2,
+      "other_company",
+      "other_company",
+      0.98,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_012",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_013",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_014",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_015",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_016",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_017",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_018",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_019",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_020",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_021",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_022",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_023",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_024",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_025",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_026",
+      2,
+      "other_company",
+      "other_company",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_027",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_028",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_029",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_030",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_031",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_032",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_033",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_034",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_035",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_036",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_037",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_038",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_039",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_040",
+      2,
+      "other_company",
+      "other_company",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_041",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_042",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_043",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_044",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_045",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_046",
+      2,
+      "cash_like",
+      "cash_like",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_047",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_048",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_049",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_050",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_051",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_052",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_053",
+      2,
+      "other_company",
+      "other_company",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_054",
+      2,
+      "other_company",
+      "other_company",
+      0.99,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_055",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_056",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_057",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_058",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_059",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_060",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_061",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_062",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_063",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_064",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_065",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_066",
+      2,
+      "other_company",
+      "other_company",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_067",
+      2,
+      "cash_like",
+      "cash_like",
+      1,
+      true
+    ],
+    [
+      "lines",
+      "UFO-v0_line_068",
+      2,
+      "cash_like",
+      "cash_like",
+      1,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_009",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_011",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_017",
+      2,
+      false,
+      false,
+      0.96,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_026",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_033",
+      2,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_048",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_056",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_002_064",
+      2,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_037",
+      2,
+      false,
+      false,
+      0.96,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_040",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_043",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_044",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_057",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_007_061",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_009_011",
+      2,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_009_033",
+      2,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_009_056",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_009_064",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_010_050",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_011_033",
+      2,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_011_056",
+      2,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_011_064",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_012_028",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_015_021",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_017_026",
+      2,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_017_048",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_019_055",
+      2,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_026_048",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_033_056",
+      2,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_033_064",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_037_040",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_037_043",
+      2,
+      false,
+      false,
+      0.94,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_037_044",
+      2,
+      false,
+      false,
+      0.88,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_037_057",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_037_061",
+      2,
+      false,
+      false,
+      0.89,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_038_057",
+      2,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_040_043",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_040_044",
+      2,
+      false,
+      false,
+      0.84,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_040_057",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_040_061",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_043_044",
+      2,
+      false,
+      false,
+      0.91,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_043_057",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_043_061",
+      2,
+      false,
+      false,
+      0.95,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_044_057",
+      2,
+      false,
+      false,
+      0.89,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_044_061",
+      2,
+      false,
+      false,
+      0.9,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_056_064",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_057_061",
+      2,
+      false,
+      false,
+      0.92,
+      true
+    ],
+    [
+      "pairs",
+      "UFO-v0_pair_058_067",
+      2,
+      false,
+      false,
+      0.9299999999999999,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_header_line",
+      2,
+      "line_1",
+      "line_1",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_ticker_col",
+      2,
+      "col_C",
+      "col_C",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_name_col",
+      2,
+      "col_E",
+      "col_E",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_weight_col",
+      2,
+      "col_I",
+      "col_I",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_weight_unit",
+      2,
+      "percent_sign",
+      "percent_sign",
+      1,
+      true
+    ],
+    [
+      "layout_v1",
+      "UFO-v1_flag_col",
+      2,
+      "col_M",
+      "col_M",
+      0.74,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_header_line",
+      2,
+      "line_1",
+      "line_1",
+      0.96,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_ticker_col",
+      2,
+      "col_S",
+      "col_S",
+      0.98,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_name_col",
+      2,
+      "col_U",
+      "col_U",
+      0.99,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_weight_col",
+      2,
+      "col_V",
+      "col_V",
+      0.98,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_weight_unit",
+      2,
+      "percent_sign",
+      "percent_sign",
+      0.99,
+      true
+    ],
+    [
+      "layout_v2",
+      "UFO-v2_flag_col",
+      2,
+      "col_F",
+      "col_F",
+      1,
+      true
+    ]
+  ],
+  "field_columns": [
+    "task",
+    "item",
+    "repeat",
+    "label",
+    "choice",
+    "confidence",
+    "consistent"
+  ]
+}

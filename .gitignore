@@ -1,0 +1,18 @@
+# Keep the public project independent from local runtime state.
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.jsonl
+runtime/
+data/
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+dist/
+build/

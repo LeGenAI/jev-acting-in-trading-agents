@@ -1,0 +1,27 @@
+{
+  "spacex": {
+    "label": "SpaceX 비중",
+    "pass_min_pct": 10.0,
+    "caution_min_pct": 5.0
+  },
+  "cost": {
+    "label": "보수·비용 (총보수)",
+    "pass_max_pct": 0.5,
+    "caution_max_pct": 0.8
+  },
+  "liquidity": {
+    "label": "유동성·괴리율",
+    "pass_min_adv_usd_m": 10.0,
+    "caution_min_adv_usd_m": 2.0,
+    "pass_max_abs_premium_pct": 0.25,
+    "caution_max_abs_premium_pct": 0.5,
+    "pass_max_spread_pct": 0.2,
+    "caution_max_spread_pct": 0.5
+  },
+  "diversification": {
+    "label": "분산·중복도",
+    "pass_max_top1_pct": 25.0,
+    "caution_max_top1_pct": 40.0,
+    "pass_min_holdings": 25
+  }
+}
